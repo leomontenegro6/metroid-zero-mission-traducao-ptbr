@@ -104,17 +104,17 @@ Revisão: 100%
 
 **R2**: Isso foi feito para aumentar a compatibilidade da tradução com diversos hacks disponíveis, e para que o processo de patching seja simples sem necessitar de uma ferramenta de patcher. No entanto, nos nossos testes, mesmo a expansão da ROM pode não ser suficiente, e para cada hack pode ser necessário fazer customizações adicionais pós-aplicação da tradução.
 
-**P3**: Tentei combinar o randomizer com os patches do ProjectZM e/ou Super Metroid Revamp, mas não funcionou. Isso é normal?
+**P3**: Como eu faço para fazer a tradução funcionar com randomizers?
 
-**R3**: De acordo com os autores, o randomizer só funciona com o jogo vanilla. Mesmo o ProjectZM sendo bem próximo ao original, as mudanças de gameplay feitas pelo randomizer ainda não são funcionais com as mecânicas adicionais do ProjectZM. O mesmo vale pro Super Metroid Revamp que, por introduzir um mapa completamente novo com habilidades em posições diferentes, complica bastante fazer o randomizer ser funcional para ele.
-
-**P4**: Como eu faço para fazer a tradução funcionar com randomizers?
-
-**R4**: Para roms randomizadas funcionarem, o processo é um pouquinho mais trabalhoso. Para isso, siga os passos:
+**R3**: Para roms randomizadas funcionarem, o processo é um pouquinho mais trabalhoso. Para isso, siga os passos:
 1. Gere uma rom randomizada utilizando a ferramenta do MZM Randomizer (https://www.romhacking.net/utilities/1371/), escolhendo as opções que desejar;
 2. Aplique o patch de tradução, o que deve garantir que a maioria dos assets traduzidos prevaleçam;
 3. Aplique o patch de consertos pós-randomizador, para desfazer determinados assets da tradução que podem conflitar com o randomizer.
 Dessa maneira, eu consegui zerar o jogo randomizado com um seed, e a tradução funcionou normalmente.
+
+**P4**: Tentei combinar o randomizer com os patches do ProjectZM e/ou Super Metroid Revamp, mas não funcionou. Isso é normal?
+
+**R4**: De acordo com os autores, o randomizer só funciona com o jogo vanilla. Mesmo o ProjectZM sendo bem próximo ao original, as mudanças de gameplay feitas pelo randomizer ainda não são funcionais com as mecânicas adicionais do ProjectZM. O mesmo vale pro Super Metroid Revamp que, por introduzir um mapa completamente novo com habilidades em posições diferentes, complica bastante fazer o randomizer ser funcional para ele.
 
 **P5**: O ProjectZM está fazendo uso do "Standard Patch" ou do "Unknown Items Enabled"?
 

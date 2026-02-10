@@ -67,7 +67,7 @@ A versão 1.1 da tradução conta com as seguintes novidades:
 - Tornada a tradução compatível com alguns hacks de aprimoramento, como:
   - ProjectZM: Hack que implementa uma série de aprimoramentos de QoL para o jogo original. Projetado para corrigir erros e adicionar novas rotas de gameplay, truques e mecânicas. É parecido com o que o Super Metroid Redux faz com o jogo original de SNES.
   - Super Metroid Revamp: Hack que tenta recriar o Super Metroid na engine do Metroid Zero Mission. É um sucessor do antigo "Super Metroid: GBA Edition".
-  - MZM Randomizer: Permite gerar versões do jogo completamente aleatorizadas, com posições de itens trocadas, paletas de cor modificadas, etc. Para mais informações, veja a seção de perguntas e respostas (https://github.com/leomontenegro6/metroid-zero-mission-traducao-ptbr).
+  - MZM Randomizer: Permite gerar versões do jogo completamente aleatorizadas, com posições de itens trocadas, paletas de cor modificadas, etc. Para mais informações, veja a seção de perguntas e respostas (https://github.com/leomontenegro6/metroid-zero-mission-traducao-ptbr?tab=readme-ov-file#perguntas-e-respostas).
 
 Nos nossos testes, os hacks de aprimoramento acima funcionaram muito bem com a tradução, e eu consegui zerar o jogo com todos eles sem problemas. No entanto, para outros hacks além dos listados acima, será preciso fazer trabalhos adicionais de adaptação, o que pode ser relativamente trabalhoso. Caso alguém se interesse em tentar tornar a tradução compatível com algum outro hack, veja a seção de perguntas e respostas no repositório do GitHub (https://github.com/leomontenegro6/metroid-zero-mission-traducao-ptbr).
 

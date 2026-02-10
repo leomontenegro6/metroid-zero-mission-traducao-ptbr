@@ -67,7 +67,7 @@ A versão 1.1 da tradução conta com as seguintes novidades:
 [list]
 [*][url=https://metroidconstruction.com/hack.php?id=531][color=#388d40]ProjectZM[/color][/url]: Hack que implementa uma série de aprimoramentos de QoL para o jogo original. Projetado para corrigir erros e adicionar novas rotas de gameplay, truques e mecânicas. É parecido com o que o Super Metroid Redux faz com o jogo original de SNES.
 [*][url=https://metroidconstruction.com/hack.php?id=709][color=#388d40]Super Metroid Revamp[/color][/url]: Hack que tenta recriar o Super Metroid na engine do Metroid Zero Mission. É um sucessor do antigo "Super Metroid: GBA Edition".
-[*][url=https://www.romhacking.net/utilities/1371/][color=#388d40]MZM Randomizer[/color][/url]: Permite gerar versões do jogo completamente aleatorizadas, com posições de itens trocadas, paletas de cor modificadas, etc. Para mais informações, veja a [url=https://github.com/leomontenegro6/metroid-zero-mission-traducao-ptbr]seção de perguntas e respostas[/url] e respostas.
+[*][url=https://www.romhacking.net/utilities/1371/][color=#388d40]MZM Randomizer[/color][/url]: Permite gerar versões do jogo completamente aleatorizadas, com posições de itens trocadas, paletas de cor modificadas, etc. Para mais informações, veja a seção de perguntas e respostas e respostas mais abaixo.
 [/list]
 [/list]
 
@@ -140,6 +140,38 @@ Changelog
 [li]Ao Cosmic e The Brothers Crafters, pelos hacks do ProjectZM e Super Metroid Revamp.[/li]
 [li]À toda comunidade do Metroid Construction, pelo suporte geral.[/li]
 [/list]
+
+—————————————————–
+[b]Perguntas e Respostas[/b]
+—————————————————–
+
+P1: Como eu faço para combinar a tradução com os patches de aprimoramento, como ProjectZM e Super Metroid Revamp por exemplo?
+
+R1: Junto ao arquivo zipado contendo o patch de tradução da versão vanilla, também estão patches opcionais contendo a tradução e cada patch de aprimoramento combinados. Optei por distribuir assim para facilitar o uso para usuários finais, e esses patches foram inclusos mediante permissão dos autores originais. 
+
+P2: Vi que a versão nova aumentou o tamanho da ROM de 8mb para 16mb. Por que isso foi feito, se a rom tem espaço de sobra e não precisaria expandir?
+
+R2: Isso foi feito para aumentar a compatibilidade da tradução com diversos hacks disponíveis, e para que o processo de patching seja simples sem necessitar de uma ferramenta de patcher. No entanto, nos nossos testes, mesmo a expansão da ROM pode não ser suficiente, e para cada hack pode ser necessário fazer customizações adicionais pós-aplicação da tradução.
+
+P3: Como eu faço para fazer a tradução funcionar com randomizers?
+
+R3: Para roms randomizadas funcionarem, o processo é um pouquinho mais trabalhoso. Para isso, siga os passos:
+1. Gere uma rom randomizada utilizando a ferramenta do MZM Randomizer (https://www.romhacking.net/utilities/1371/), escolhendo as opções que desejar;
+2. Aplique o patch de tradução, o que deve garantir que a maioria dos assets traduzidos prevaleçam;
+3. Aplique o patch de consertos pós-randomizador, para desfazer determinados assets da tradução que podem conflitar com o randomizer.
+Dessa maneira, eu consegui zerar o jogo randomizado com um seed, e a tradução funcionou normalmente.
+
+P4: Tentei combinar o randomizer com os patches do ProjectZM e/ou Super Metroid Revamp, mas não funcionou. Isso é normal?
+
+R4: De acordo com os autores, o randomizer só funciona com o jogo vanilla. Mesmo o ProjectZM sendo bem próximo ao original, as mudanças de gameplay feitas pelo randomizer ainda não são funcionais com as mecânicas adicionais do ProjectZM. O mesmo vale pro Super Metroid Revamp que, por introduzir um mapa completamente novo com habilidades em posições diferentes, complica bastante fazer o randomizer ser funcional para ele.
+
+P5: O ProjectZM está fazendo uso do "Standard Patch" ou do "Unknown Items Enabled"?
+
+R5: Estamos usando o "Standard Patch", por ser o padrão e mais recomendado para a maioria dos usuários. A versão de itens desconhecidos ativados é mais mirado para jogadores experientes e speedrunners. Caso queira tentar essa versão, veja a pergunta nº 6 abaixo.
+
+P6: A tradução é compatível com outros hacks de aprimoramento, além dos mencionados?
+
+R6: Até o momento, apenas o ProjectZM e o Super Metroid Revamp foram tornados compatíveis com a tradução. Para cada um deles, foi necessário fazer um volume de trabalho considerável que foi além de apenas mergear assets, chegando a precisar retraduzir diversos assets do jogo. Acredito que o mesmo talvez precise ser feito para outros hacks, o que seria bastante trabalhoso. No entanto, caso queira tornar algum outro hack compatível com a tradução, sinta-se livre de forkar o repositório e experimentar.
 
 —————————————————–
 [b]Imagens[/b]

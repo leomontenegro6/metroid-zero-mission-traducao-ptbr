@@ -220,7 +220,7 @@ block_1_str_046:
   db 0x00, 0xFF
 
 block_1_str_047:
-  .stringn "<4D><80>SALA DO MAPA"
+  .stringn "<3B><80>SALA DE SALVAMENTO"
   db 0x00, 0xFF
 
 block_1_str_048:

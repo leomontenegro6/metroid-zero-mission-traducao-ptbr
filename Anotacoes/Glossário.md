@@ -5,6 +5,8 @@
     - Charge Beam: Raio Carregado
     - Ice Beam: Raio de Gelo
     - Wave Beam: Raio Ondular
+    - Wide Beam: Raio Amplo
+    - Spazer Beam: Raio Esparso
     - Plasma Beam: Raio de Plasma
     - Power Grip: Garra de Força
     - Grapple Beam: Raio de Arpéu
@@ -22,6 +24,7 @@
     - Gravity Suit: Traje Gravitacional
     - Vi-O-La Suit: Traje Vi-O-La
     - Legacy Suit: Traje Legado
+    - Fusion Suit: Traje Fusão
 - Habilidades de esfera
     - Morph Ball: Morfosfera
     - Spider Ball: Aracnosfera
@@ -30,8 +33,10 @@
 - Habilidades de perna e salto
     - Speed Booster: Acelerador
     - High Jump: Pulo Alto
+    - Hi-Jump Boots: Botas de Pulo Alto
     - Screw Attack: Ataque Giratório
     - Space Jump: Salto Espacial
+    - Power Slide: Superdeslize
 - Morfologia
     - Alpha Metroid: Metroid Alfa
     - Zeta Metroid: Metroid Zeta
@@ -52,4 +57,7 @@
 - Diversos
     - Power Suit: Traje de Força
     - Missile Expansion: Expansão missilística
-    - Aeion: Eion
+    - Arachno Impulse: Aracnoimpulso
+    - Aeion: Éion
+    - LogBook : Banco de Dados
+    - Space Pirates : Piratas Espaciais
